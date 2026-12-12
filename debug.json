@@ -1,0 +1,144 @@
+{
+  "time": "2026-12-11T19:07:32+09:00",
+  "tool_version": "13",
+  "candidates": [
+    {
+      "id": "g1-1",
+      "genre": "ベガルタ仙台",
+      "title": "ベガルタ仙台・MF鎌田 厚みのある攻撃に自信 12日の大宮戦で「ボール保持の時間長くしたい」",
+      "source": "河北新報オンライン",
+      "published": "2026-12-11T12:00+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g1-2",
+      "genre": "ベガルタ仙台",
+      "title": "ベガルタ仙台 対 サンフレッチェ広島 ハイライト・ゴール・試合統計(2-0)| All Football",
+      "source": "懂球帝",
+      "published": "2026-12-11T07:06+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g1-3",
+      "genre": "ベガルタ仙台",
+      "title": "【絶対に負けられない】勝って2位・仙台に勝点で並べ!J2第22節 RB大宮アルディージャvsベガルタ仙台 プレビュー",
+      "source": "Howl.Link",
+      "published": "2026-12-10T19:00+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-1",
+      "genre": "AI",
+      "title": "NTTデータ、しんきん共同センターに共同利用型生成AIサービスを提供 「LITRON Generative Assistant on finposs」",
+      "source": "株式会社インプレス",
+      "published": "2026-12-11T18:17+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g2-2",
+      "genre": "AI",
+      "title": "【生成AI大賞2026】ファイヤーサイドチャットに各界の有識者4名が登壇決定",
+      "source": "Excite エキサイト",
+      "published": "2026-12-11T18:15+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-3",
+      "genre": "AI",
+      "title": "調査レポート:ママの3人に1人が商品選びに生成AI、ベビーカーでは3割に|子育て世帯の購買における生成AI活用調査2026(株式会社コズレ)",
+      "source": "ZDNET Japan",
+      "published": "2026-12-11T18:00+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-4",
+      "genre": "AI",
+      "title": "SHARPブース出展!マスコット「NIAH」との記念撮影や生成AI体験",
+      "source": "セレッソ大阪オフィシャルウェブサイト",
+      "published": "2026-12-11T16:03+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-5",
+      "genre": "AI",
+      "title": "動画生成AI「Seedance 2.6」いよいよ登場か アリババ「HappyWan」との差に注目",
+      "source": "ASCII.jp",
+      "published": "2026-12-11T15:50+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g2-6",
+      "genre": "AI",
+      "title": "【日本私立大学連盟の加盟大学115校を調査】生成AIの利用の指針の公開ページを確認できたのは81校(70.4%)。課題",
+      "source": "ニコニコニュース",
+      "published": "2026-12-11T15:45+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-7",
+      "genre": "AI",
+      "title": "『ナタ』に続く新たな衝撃! 中国のAI映画『Born of the Tide』が生成AIと伝統手法の融合で挑む“人間ドラマ”",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-11T15:41+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-8",
+      "genre": "AI",
+      "title": "ネット通販の買い物、検討に「生成AI利用」は世代問わず4割台 20代は検索での商品比較・公式サイトを見る人が少なめ",
+      "source": "Excite エキサイト",
+      "published": "2026-12-11T15:23+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-9",
+      "genre": "AI",
+      "title": "【トランスコスモスオンラインセミナー】生成AIに“言及される”企業になるには? -不動産・住宅 編-を1月21日(木)に開催",
+      "source": "Infoseek",
+      "published": "2026-12-11T15:15+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-10",
+      "genre": "AI",
+      "title": "NTTデータ、共同利用生成AIを42信金が利用 業務効率化後押し",
+      "source": "ニッキンONLINE",
+      "published": "2026-12-11T14:12+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-11",
+      "genre": "AI",
+      "title": "NTTデータ、信用金庫業界に向けて「共同利用型」の生成AIサービスを提供開始",
+      "source": "EnterpriseZine",
+      "published": "2026-12-11T14:08+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-12",
+      "genre": "AI",
+      "title": "「AI以外の情報」が9割。生成AIで病院を探した人が、他に見ている情報とは?",
+      "source": "アットプレス",
+      "published": "2026-12-11T14:00+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g5-1",
+      "genre": "宮城のおいしい店",
+      "title": "【宮城・鳴子温泉】黒い湯花が舞う「美肌の湯」にずんだ餅や仙台味噌ラーメンも!1泊2食1人9,900円からの『幸雲閣』",
+      "source": "千葉テレビ放送株式会社",
+      "published": "2026-12-11T14:00+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g5-2",
+      "genre": "宮城のおいしい店",
+      "title": "「ラーメンWalker宮城グランプリ」総合部門発表!1位は“懐かし系”中華そばが自慢のあの店",
+      "source": "ウォーカープラス",
+      "published": "2026-12-10T23:16+09:00",
+      "chosen": true
+    }
+  ],
+  "status_genres": [],
+  "corner_picks": {}
+}
