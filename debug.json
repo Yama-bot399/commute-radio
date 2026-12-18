@@ -1,0 +1,148 @@
+{
+  "time": "2026-12-18T08:31:23+09:00",
+  "tool_version": "13",
+  "candidates": [
+    {
+      "id": "g1-1",
+      "genre": "ベガルタ仙台",
+      "title": "<情報更新>【アクアイグニス仙台】「ベガルタ仙台フェス」開催のお知らせ",
+      "source": "ベガルタ仙台オフィシャルサイト",
+      "published": "2026-12-18T06:55+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g1-2",
+      "genre": "ベガルタ仙台",
+      "title": "サッカーJ2ベガルタ仙台 12日に年内最終戦 アウェーでRB大宮アルディージャと対戦 | TBS NEWS DIG",
+      "source": "TBS NEWS DIG",
+      "published": "2026-12-16T21:43+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-1",
+      "genre": "AI",
+      "title": "アドビ、Adobe Creative Cloud全体で生成AIの選択肢、コントロール性、透明性を拡充",
+      "source": "jp.pronews.com",
+      "published": "2026-12-18T08:14+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-2",
+      "genre": "AI",
+      "title": "【3社の失敗談】生成AIで「仕事激増」「想定外の請求」...それでも成果が出た打開策(ビジネス+IT)",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-18T07:07+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g2-3",
+      "genre": "AI",
+      "title": "【Museで無料】動画生成AIランキング世界1位!Metaの「Muse Video 2」の概要・使い方・作れる動画! ~新画像生成AI「Muse Image 2」も登場",
+      "source": "ライブドアニュース",
+      "published": "2026-12-18T07:04+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g2-4",
+      "genre": "AI",
+      "title": "Yahoo!ふるさと納税、生成AIに相談しながらお礼品を探せる機能を提供",
+      "source": "日本ネット経済新聞",
+      "published": "2026-12-18T07:00+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g2-5",
+      "genre": "AI",
+      "title": "生成AIを一括オフ。PhotoshopやLightroomに新設定が追加(PC Watch)",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-18T06:56+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g2-6",
+      "genre": "AI",
+      "title": "「新興宗教感がある」漫画家・ヤマザキマリが危うさを感じた「生成AIの優しすぎる回答」 | ニュースな本",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-18T06:30+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-7",
+      "genre": "AI",
+      "title": "建設・不動産の6割が生成AIを導入。それでも7割が「情報が埋もれて見つからない」経験",
+      "source": "Infoseek",
+      "published": "2026-12-18T06:10+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g2-8",
+      "genre": "AI",
+      "title": "多忙なジェンスン・フアン氏が個別に約束 書き換えた業界の常識 生成AI救う「考える倉庫」に",
+      "source": "日経ビジネス電子版",
+      "published": "2026-12-18T02:56+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-9",
+      "genre": "AI",
+      "title": "【パリ日本文化会館】アニメ監督が語る!生成AIと制作現場のリアル、そしてアニメーションの未来",
+      "source": "在仏日本人会",
+      "published": "2026-12-18T01:09+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-10",
+      "genre": "AI",
+      "title": "アリババの動画生成AI「HappyWan」がネイティブ4KとHDR直接出力に対応、虎鯨文娯の「鯨鋭AI」も映画制作ラインに接続",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-18T00:35+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-11",
+      "genre": "AI",
+      "title": "AdobeがPhotoshop 28.1を公開、生成AIを止めるスイッチを搭載",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-18T00:19+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-12",
+      "genre": "AI",
+      "title": "〔寄り道〕生成AI利用率初の過半、学歴差拡大",
+      "source": "NNAアジア",
+      "published": "2026-12-18T00:00+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g5-1",
+      "genre": "宮城のおいしい店",
+      "title": "「ラーメンWalker宮城グランプリ」新店部門発表!1位は”打ち立て麺”で味わうつけ麺が自慢の店",
+      "source": "ウォーカープラス",
+      "published": "2026-12-18T03:53+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g5-2",
+      "genre": "宮城のおいしい店",
+      "title": "「ラーメンWalker宮城グランプリ」新店部門発表!1位は独特の香ばしさが魅力の店",
+      "source": "ウォーカープラス",
+      "published": "2026-12-17T22:22+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g5-3",
+      "genre": "宮城のおいしい店",
+      "title": "【オリックス】宮城大弥、今オフは「帰省返上」左肘手術でリハビリ中「沖縄に帰ることはシーズンを頑張ったご褒美」故郷でのラーメンもA&Wもお預け...来年5月の実戦復帰を想定",
+      "source": "パ・リーグ.com",
+      "published": "2026-12-17T05:00+09:00",
+      "chosen": false
+    }
+  ],
+  "status_genres": [],
+  "corner_picks": {
+    "小説": "ゴールデンスランバー（伊坂幸太郎）",
+    "猫": "猫が前足でふみふみする理由",
+    "音楽": "[Alexandros]"
+  }
+}
