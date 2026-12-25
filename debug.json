@@ -1,0 +1,148 @@
+{
+  "time": "2026-12-25T09:04:00+09:00",
+  "tool_version": "13",
+  "candidates": [
+    {
+      "id": "g1-1",
+      "genre": "ベガルタ仙台",
+      "title": "ベガルタ仙台ソシオマガジン運用再開およびログイン方法変更のお知らせ",
+      "source": "ベガルタ仙台オフィシャルサイト",
+      "published": "2026-12-24T12:00+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g1-2",
+      "genre": "ベガルタ仙台",
+      "title": "岡野一恭平、ベガルタ仙台に2028年2月加入内定 中央大学3年MF、川崎フロンターレ育ちの経歴",
+      "source": "https://mediadogs.jp/",
+      "published": "2026-12-24T11:37+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g2-1",
+      "genre": "AI",
+      "title": "【2026年12月25日】最新生成AIニュース5選:Grok 4.8の1.8T循環モデル、OpenAI「EIM-1」の結婚式レポート、DeepSeek V4.1 Flashの43分の1コスト革命|リサ",
+      "source": "Howl.link",
+      "published": "2026-12-25T08:16+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g2-2",
+      "genre": "AI",
+      "title": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発/運用工程は? 点検のポイントは?:約6割が時短も実感",
+      "source": "ITmedia",
+      "published": "2026-12-25T08:00+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g2-3",
+      "genre": "AI",
+      "title": "生成AIは「道具」か「相談相手」か――生成AIへの依存傾向を測る日本語版尺度を開発〜関西大などの国際研究チーム",
+      "source": "教育家庭新聞社",
+      "published": "2026-12-25T07:08+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-4",
+      "genre": "AI",
+      "title": "【EC企業のリアルAI活用最前線】八代目儀兵衛 近藤希史COO「生成AIコールエージェントの実証本格化」",
+      "source": "日本ネット経済新聞",
+      "published": "2026-12-25T07:04+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g2-5",
+      "genre": "AI",
+      "title": "「定額」終了で請求額が急増?生成AIの維持費、過半数の経営者が「2~3年内に経営課題」と悲鳴【日米中独調査】",
+      "source": "ニコニコニュース",
+      "published": "2026-12-25T07:03+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-6",
+      "genre": "AI",
+      "title": "生成AI時代の新卒採用ブランディングは“学生の本音”から考える",
+      "source": "PR TIMES",
+      "published": "2026-12-25T07:00+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-7",
+      "genre": "AI",
+      "title": "遠州の花札 アプリで再現 袋井の企業制作 生成AIで独学",
+      "source": "静岡新聞DIGITAL",
+      "published": "2026-12-25T06:00+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-8",
+      "genre": "AI",
+      "title": "【金融機関向け無料資料】生成AIを業務の流れに組み込むには?銀行・保険・証券など5業態の活用例と5つのリスク対策をまとめたガイドを公開",
+      "source": "Excite エキサイト",
+      "published": "2026-12-25T05:10+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-9",
+      "genre": "AI",
+      "title": "生成AIからMovable Typeを安全に操作 --「Movable Type SmartSync Platform」でMCPオプションのベータ版提供を開始",
+      "source": "Excite エキサイト",
+      "published": "2026-12-25T03:10+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-10",
+      "genre": "AI",
+      "title": "信用金庫の生成AI共同研究会「GEN×しんきんラボ supported by neoAI」が第2期を開始、参加は46団体に",
+      "source": "Infoseek",
+      "published": "2026-12-25T00:10+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-11",
+      "genre": "AI",
+      "title": "学校向け生成AIガイドラインの改定素案が提示される:教育とICT Online",
+      "source": "日経BP",
+      "published": "2026-12-24T23:49+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g2-12",
+      "genre": "AI",
+      "title": "子どもたちと生成AIのこれから ― 安井政樹准教授が十勝毎日新聞に掲載",
+      "source": "www.siu.ac.jp",
+      "published": "2026-12-24T22:46+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g5-1",
+      "genre": "宮城のおいしい店",
+      "title": "「ラーメンWalker宮城グランプリ」総合部門発表!1位は“懐かし系”中華そばが自慢のあの店",
+      "source": "ウォーカープラス",
+      "published": "2026-12-25T03:08+09:00",
+      "chosen": true
+    },
+    {
+      "id": "g5-2",
+      "genre": "宮城のおいしい店",
+      "title": "12/13(金)「東北わくわくマルシェ」開幕!海鮮いくら丼、さんまバーガーなど岩手・宮城・福島グルメ&物産が大集合!",
+      "source": "ウォーカープラス",
+      "published": "2026-12-24T13:43+09:00",
+      "chosen": false
+    },
+    {
+      "id": "g5-3",
+      "genre": "宮城のおいしい店",
+      "title": "鶏の濃厚な旨味にハマる!ラーメンWalker宮城が注目する鶏そばの新店3選",
+      "source": "ウォーカープラス",
+      "published": "2026-12-24T02:32+09:00",
+      "chosen": true
+    }
+  ],
+  "status_genres": [],
+  "corner_picks": {
+    "小説": "宮部みゆき『火車』",
+    "猫": "猫の「睡眠時間」と夢を見る仕組みについて",
+    "音楽": "ロックバンド「back number」の魅力とエピソード"
+  }
+}
