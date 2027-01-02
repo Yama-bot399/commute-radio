@@ -1,0 +1,553 @@
+{
+  "title": "通勤ラジオ",
+  "description": "毎朝届く、自分専用のニュース番組",
+  "feed": "https://yama-bot399.github.io/commute-radio/feed.xml",
+  "updated": "2027-01-02T10:09:59+09:00",
+  "tool_version": "13",
+  "notices": [],
+  "last_run": {
+    "time": "2027-01-02T10:09:59+09:00",
+    "result": "skipped",
+    "message": "作成しない曜日のためお休み"
+  },
+  "episodes": [
+    {
+      "id": "20270101-1020",
+      "title": "1月1日（金）の通勤ラジオ",
+      "date": "2027-01-01T10:20:34+09:00",
+      "file": "episodes/20270101-1020.mp3",
+      "script": "episodes/20270101-1020.txt",
+      "bytes": 3948288,
+      "duration": 493.5,
+      "mode": "ai",
+      "chars": 2986,
+      "engine": "gemini",
+      "rate_factor": 1.0,
+      "speech_minutes": 8.09,
+      "tool_version": "13",
+      "weather": "",
+      "topics": [
+        {
+          "genre": "ベガルタ仙台",
+          "title": "ベガルタ仙台・MF岩渕弘人選手 憧れの梁勇基さんと対談「10番でキャプテンマークを巻いている姿がかっこいいなと」",
+          "source": "河北新報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11b20yRTdwcUlndGdfcmpJNUFQOXBDU0ZxTURpMXZkSlpwRlN4Y2xEb1hLLUVyblI1aU5fLWV2aDBEZkNkWHpZRldiZjJpT2Q2QnV3Ni1HSE9iVE0?oc=5"
+        },
+        {
+          "genre": "ベガルタ仙台",
+          "title": "【オンライン限定】まだまだ続く ベガルタ仙台・岩渕弘人選手と梁勇基さん対談 震災直後の川崎戦「すごく感動した」",
+          "source": "河北新報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UaWpjdTBYSVpDZGtWMzhvMFlIczRhc055ZjB2ZjQ5Z182UXRJT2d6VVJZaC1JZ0RaU0trWnRPWmpZY0YxNUl1TWlWMWs0WmpqbVp6clA3WWpvY2M?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "年賀状まだ間に合う! YouCamアプリ、生成AI活用の2027年お正月限定コンテンツが登場",
+          "source": "株式会社インプレス",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fQzVsanJaQlA3aVkyaGpvaWxIYWFfRjRmMG5HTk00T2dNSEFRNXhISGJ6NHZyaWxWWnhELUtvUGNmUHJtR1JuR0VlNEdqczVTM3NzU3d5VEpBNHRaT3hkcmJJbw?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "メンタル不調が強い人ほど生成AIに悩み相談|東北大学・岡山大学が調査",
+          "source": "innovaTopia",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nNWZIRDQwNXBHZTNreWViY2JoWHJwUlc2YUp2WVhvd0JNdDlGallQZXAyOWpiaV9GLXBZeEd5SUMyc2M3dTZxZEV5UFRvb2FicU5NNFNfMmFfWmZialZLUlc4ZGpwVXJz?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "NLPeanuts、共同通信社に生成AIによる英文記事執筆支援システムを導入 海外へのニュース発信を加速",
+          "source": "北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTnZ4bW9TS0QwdkNaMDFLOW5FaWJ0TmpDUzdiblc2MnBjSlhCak5sUXY1SVltcmxIaUY1Q3dLS1lhOWhDckljRnY5aW4zdFZNRVE3TE95cFh1UnNYcmRlTDZ3VlZzNi1sNXp5alZTTFg1c1VsZG9SVHNHVFlHeU1WdkgzLWxNQTBk?oc=5"
+        },
+        {
+          "genre": "小説",
+          "title": "辻村深月『かがみの孤城』",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "猫",
+          "title": "猫のヒゲの根元にある感覚毛と神経の仕組みについて",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "宮城のおいしい店",
+          "title": "「ラーメンWalker宮城グランプリ」新店部門発表!1位は”打ち立て麺”で味わうつけ麺が自慢の店",
+          "source": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iT2h2b29vZGtxSE9xaXpEZFFfX05vN0ZSYjh4WjBZeGloZ0xudkk2U0Z6XzBwcU5VYVZQM1NIZ3VfTDQyTTh5ODl2cTlXRGszNGE3NlR0VXBIZ3B5ZnZxOUlMYktJY0hoS0Z3cFY0aG9WWk4zTFp1WWMwM0c?oc=5"
+        },
+        {
+          "genre": "宮城のおいしい店",
+          "title": "【宮城・仙台】ジュワ~ッと口の中に広がる鶏の旨味!気鋭の店主が手掛ける渾身の塩ラーメン",
+          "source": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZUTU2bXlsOU43cHhpMExOZExPclNZLXNKVm9NSjI3bGFYUU5ocWdNcGJ4VVM2cjcxSWtmXzc3Wk9RcWhvNTNiU3VLaHl6aXAyTW5FOEp3M3E4a05MTmtqVlRDN2k0V3ZUdlA5SlU2ZlpabVVQMnNsWkxvWQ?oc=5"
+        },
+        {
+          "genre": "音楽",
+          "title": "ロックバンド「SUPER BEAVER」の魅力とエピソード",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        }
+      ]
+    },
+    {
+      "id": "20261231-0959",
+      "title": "12月31日（木）の通勤ラジオ",
+      "date": "2026-12-31T09:59:02+09:00",
+      "file": "episodes/20261231-0959.mp3",
+      "script": "episodes/20261231-0959.txt",
+      "bytes": 6760704,
+      "duration": 845.1,
+      "mode": "ai",
+      "chars": 5039,
+      "engine": "gemini",
+      "rate_factor": 1.0,
+      "speech_minutes": 13.95,
+      "tool_version": "13",
+      "weather": "",
+      "topics": [
+        {
+          "genre": "ベガルタ仙台",
+          "title": "「積極的にアクションを起こしてやっていきたい」サッカーJ2ベガルタ仙台・梅木翼選手【ヒーローインタビュー】",
+          "source": "dメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVzBmZHE2R2pyRkd1bjhGTWdwSW9DczVKLVhZcm8xN2hSVWNQMnpSaG9wM0dnenpiMDhtMGpvT0Zhdnhqd1NZQVpqQm5xSzhsTENraFFLdk5lcXhXSlQ1X2pYZmU5VldCbVo5UDhTMDlGOGI5c2ptY3VrMzlQWmttXzZwYU4tWFVq0gGEAUFVX3lxTE52SHZIbGU5OVM5VjJDeFFscWZBOVFlWUVtclJ3Mi1UckpTM1lWbm5jNzF4LTMwV2xvTDJQWTczYzdjWkZ3LWszNGJqYnRJSGJBekNsczBQZDU3MkxKa25EWVhNeEtpMVdBNjhSMzdQbHNYOWUwMFJzdXZseEMwRU5VX0RhTQ?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "生成AI活用の「3つの100」達成 川崎汽船、統合運用力に厚み",
+          "source": "ニッキンONLINE",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xVG1NeDNzaGFMYWIwb0FNd3ZNd1l6M1o3c213d3BacURHTVQ1UFpIQ1pPQV8talFJS3JXSFNxdWphd3RXNlRLNWp0bFAwM3dNQmk4MmF3?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "韓国、健康情報の検索もAI時代...3人に1人が生成AIを活用、1年で14.7ポイント増(KOREA WAVE)",
+          "source": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9STy1vazh4THAtbDZnanNvVlBiczBicm5UVzUta1U4VVRpXzhNTy1hT3ZETVgzdl94RDBxb21MOC05OE95Z3RwUXZuNFlkdENscGFpTW0zZDhieGttXy1JMl9PdkxCTVdXRFlXR3Y4bEtzYVo5NjlOaGdmNXljMFk?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "生成AIが作った偽文献、昨年の引用13万件に迫る",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPczhUYTlid19qQVpXWWZJeDMxaE9nQmwtcDBkTjFtWmp6Ui1GM0pOT09lMUp3a1BPOEp4UXBiRWFBRGdGTEU4a2c2UUtwakVScFVZUFJyMjV0X0lVc1JIZjdGY2lKS0xFX1Fqek1rbUwtdE5wOXRQb3NxeTlhMUdSUg?oc=5"
+        },
+        {
+          "genre": "小説",
+          "title": "有川浩の阪急電車",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "猫",
+          "title": "猫の鎖骨と頭が通ればすり抜けられる驚きの柔軟性の秘密",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "宮城のおいしい店",
+          "title": "宮城:年越しそば準備大詰め 仙台:地域ニュース",
+          "source": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14aTZyN2o3MGlLUFdYbF9UNFo2aVhzenZmYmswTjJ4M25seEJqRjhXZWpqT3pqMlJzSkpHbmxrMmdPOGlibDQtdVBEQU9OdFkxM1pUX2RCLThCVzc1MW9vSjNqRG1GTW1DcXFoaGJBRF95UQ?oc=5"
+        },
+        {
+          "genre": "音楽",
+          "title": "スリーピースロックバンドのWANIMA",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        }
+      ]
+    },
+    {
+      "id": "20261230-1017",
+      "title": "12月30日（水）の通勤ラジオ",
+      "date": "2026-12-30T10:17:33+09:00",
+      "file": "episodes/20261230-1017.mp3",
+      "script": "episodes/20261230-1017.txt",
+      "bytes": 7554240,
+      "duration": 944.3,
+      "mode": "ai",
+      "chars": 5855,
+      "engine": "gemini",
+      "rate_factor": 1.0,
+      "speech_minutes": 15.6,
+      "tool_version": "13",
+      "weather": "",
+      "topics": [
+        {
+          "genre": "ベガルタ仙台",
+          "title": "ベガルタ仙台、マスコット・ベガッ太を1ヶ月の出演停止処分 13日の札幌戦で不適切行動「再発防止に努め、信頼回復に全力を尽くしてまいります」",
+          "source": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5STUM0YUNNRlVoNWxxTVVxeFFOeGNCb2Jma2dQQnVSbjRESjJhdFp5aGpmUVRDcHc0WWFLdE5hdTFLNEtNRVBwNnJjVnpzV1hXZ1QtemptcjhVUW1RU2RCWFZKM3pVcEdyc1FwLXo1Zw?oc=5"
+        },
+        {
+          "genre": "ベガルタ仙台",
+          "title": "ベガルタ仙台に訪れた「何とも贅沢な悩み」を考える<武藤文雄の目>",
+          "source": "河北新報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBseEVseGc1NU8tSHd1aExCcXc0QWZSSFd4dTA2dVZKOTNId2lGbTU0U3RkVWVqVGllc1dVTzFheS0yS2VhV1EtYVEwWEZVeGg1a3VQa1lmZTJib0k?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "危うい生成AIの「使い放題」 DMMが115モデルのコストと情報を一元管理",
+          "source": "キーマンズネット",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14QllfRHdEeE1Vbkg1LTJBSTNpOVRfTVo3Q2d1SXZ3M2dfZzY4Uzl6U1ppMVhZbWJMamJadTdBZFlWTG9mX1RzVnN6SFo2VmQ5ZmhDelpYZ3BrR2JERjNNVmJvNDRaUQ?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "「先回りするクルマ」へ 中国・バイトダンス、生成AI「豆包」を車両に直接搭載",
+          "source": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR0xVdEpyTndaTko0S21RS0UwdjRoUHdJNVBYSXZfa2Q0MzZOak5wbHEwR1NMZThjOE05NVpmaXhERUdqMzFQYlE1ZjhLM2xtaUJmUktrSmlyazdNOVRVWlY5NDdsOWpOdkM1S3R6eFZPTTJkZnZkWEQ0cjBSdDM3NlB6Wmp1R1Et?oc=5"
+        },
+        {
+          "genre": "小説",
+          "title": "夜は短し歩けよ乙女（森見登美彦）",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "猫",
+          "title": "猫の肉球の役割と秘密",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "宮城のおいしい店",
+          "title": "「ラーメンWalker宮城グランプリ」新店部門発表!1位は独特の香ばしさが魅力の店",
+          "source": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CRlg1VEVQNl9qdl9NSVlKLTlyb3Nacm5sa1JCbXBYVl9jVmJUYVNmbUh6MWhsY2hVWS02ejUxZFMwWEx0UF9XdF8wRm9UWHVvTlRkMkRZWWx1WE1qUDkwU1N2anN0YjBvaVpGNkR5ZVhxTG51MU9JVl9NbkpSUDg?oc=5"
+        },
+        {
+          "genre": "宮城のおいしい店",
+          "title": "【宮城・仙台】 赤・白ダブルで仙台味噌を使ったまろやか味噌ラーメン",
+          "source": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fUUJSOHpaV21pTXZMWTlvbTI0YkJoZEdwVkZsV21zLXk3OUs5VnJnTUZrNmFfcklaZFR1MTNaU21URGlPWDViNmlDS3doWC1mSGNyVUljcEJqVkhwVHZRRlpESXl3WTNicVJWdnlfSjQ4V0xTYVpvZVQ5QQ?oc=5"
+        },
+        {
+          "genre": "音楽",
+          "title": "10-FEET",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        }
+      ]
+    },
+    {
+      "id": "20261229-1153",
+      "title": "12月29日（火）の通勤ラジオ",
+      "date": "2026-12-29T11:53:48+09:00",
+      "file": "episodes/20261229-1153.mp3",
+      "script": "episodes/20261229-1153.txt",
+      "bytes": 6132480,
+      "duration": 766.6,
+      "mode": "ai",
+      "chars": 4831,
+      "engine": "gemini",
+      "rate_factor": 1.0,
+      "speech_minutes": 12.64,
+      "tool_version": "13",
+      "weather": "",
+      "topics": [
+        {
+          "genre": "ベガルタ仙台",
+          "title": "リーグ最少失点のベガルタ仙台 堅守を支える岩渕&梅木のプレスの巧みさとは",
+          "source": "河北新報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TWXVlZGdUdHZGOXpsRlhyQjhOazRFcWNMMDF6Q3FmMk92Rk5PRklXdHRsM3I0aTcwRURzUjAwM3dYREdzZnlTN09na29NX00zYVJocHZiYkZ3QTQ?oc=5"
+        },
+        {
+          "genre": "ベガルタ仙台",
+          "title": "【イオンモール新利府】1月5日(火)「ベガルタ仙台コラボイベント」開催のお知らせ",
+          "source": "ベガルタ仙台オフィシャルサイト",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyX1VfMmotWkFGQWpmLWVWX3VodTh4MlM3eU9UdmFlbDlyOHg5dGlTVkRUUjJJWUxsNWFGaTJNRkpzRE5XSThJbEZYZ0NhMXY2NmpCM2pJaFMwNndGaWtwV2FxMkZ0azhUX05GZExn?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "生成AIはなぜ東国原氏の圧勝を予測できなかったのか――GPTに「反省文」を書かせてみた(萩原雅之) - エキスパート",
+          "source": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3VYVGJWRlRiOUxmNExBbHp3TVY1RDZkakE1RzVDd1UwRGNSdnRXOFkzdm82NXBwMDNZdEVsRHBxRUZUR0N2ZDNYR3gwa3U2OG55dXh6TTVDbW5MbTBhSUxPQU5TUVAxR1g3ZWZkWEJENzVaV2RBbldlR191Tk1zX3YzM3dKM3Np?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "KDDIアイレット、新卒AI研修の資料を公開 生成AIに任せきりにせず思考力とコミュニケーションを鍛える",
+          "source": "Ledge.ai",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aTjkteVdFR25xS0M5MWtldFJZMno0dXdJaDhxUnAwRlBZUmpIN01nRnlUSExJQTNDc1Q0elNsaU5xX2FSOWpRdFJ1T1YtREtEcEhSUm1hbWlFYTcxNFhFLTBtc3o1TmJMQnJVcw?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "PhotoshopとLightroomに生成AI機能を一括で無効にする設定をAdobeが追加",
+          "source": "株式会社マイナビ",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xOXpGMWI3b0pvUGhsWnVnRHNDdTYwY3FOOXVKVjQ3Tm1SeEtOOE5zMWhMVWplZV9kYUtzMTdiVzNlVVJjLVhJdjRWLVdMMVBPVzllUEg1WUY5XzFQNjZV?oc=5"
+        },
+        {
+          "genre": "小説",
+          "title": "東野圭吾『新参者』",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "猫",
+          "title": "猫のしっぽが持つ感情表現とバランスを取る役割について",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "宮城のおいしい店",
+          "title": "「ラーメンWalker宮城グランプリ」総合部門発表!1位は“懐かし系”中華そばが自慢のあの店",
+          "source": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55QUFMOWRaV1VUekdFTWFDZnJPMWswZ3psaFROV3lSNmlMX0w1cWhaSHRvcHhoUWN0X0cwdE5EUDhDY0VGd1poNHhhNmFtNkVYRFA2WGtPTTJ2S1ptd2tOOENNcXFsNjlkbm1CQ1RFVEVPZUl3VFdpWTEtQ1ZYekE?oc=5"
+        },
+        {
+          "genre": "宮城のおいしい店",
+          "title": "宮城の超人気ラーメン店が続々と新ブランドをオープン!新たな味わいを楽しもう",
+          "source": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQSms2THctdWpWLWs5eDF1NkVpaFIzT1NLVVA3Z2NfdzFkd0RSY3Z2cllQVmNvaU8xNV9scHZzLXVGSzlrOW9aOV81U1RZXzlLOVlSMW5Tb0hnb2o3dGxZY0ZQbTROYjlrQnY0?oc=5"
+        },
+        {
+          "genre": "音楽",
+          "title": "ロックバンド「クリープハイプ」の魅力と東北公演のエピソード",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        }
+      ]
+    },
+    {
+      "id": "20261228-0842",
+      "title": "12月28日（月）の通勤ラジオ",
+      "date": "2026-12-28T08:42:22+09:00",
+      "file": "episodes/20261228-0842.mp3",
+      "script": "episodes/20261228-0842.txt",
+      "bytes": 4067328,
+      "duration": 508.4,
+      "mode": "ai",
+      "chars": 2988,
+      "engine": "gemini",
+      "rate_factor": 1.0,
+      "speech_minutes": 8.34,
+      "tool_version": "13",
+      "weather": "",
+      "topics": [
+        {
+          "genre": "ベガルタ仙台",
+          "title": "ベガルタ仙台の最新の状況",
+          "source": "検索で確認",
+          "link": "",
+          "kind": "status"
+        },
+        {
+          "genre": "AI",
+          "title": "生成AIで業務時間の短縮を実感した人は71.8%、負担が増えた人は37.3% テックタッチが大企業の従業員309人に「AI疲れ」を調査",
+          "source": "Ledge.ai",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10aEphTExhbnoyQkQ3RzNPQjVZYVVpRnVFQU1LYUs1YlFHR0pBZHJVclB4TDQ4bmd1b1NpTWpISTZhbnBmU2hrM09KYjJGMWVJZ20zTV9IVDdOeThXMU0yT0dBMA?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "溶接工が「6時間」でアプリを開発 静岡の町工場が「500万円」かけて生成AI教育をした、驚きの効果",
+          "source": "ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE05d1pOQTVvT283M3RHd0xuenpSWjE0X19IaUdCZWh1aUNUZldXRHRwbVNyY3U0VHZrYUJ2XzNKOE5UUElyUzNWY1hod2lKVER4TmZkbE5VLU9mTnlSdTZxQkpCSGhjN2d1Ukp1UnRET1hsdw?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "音声を字幕化&リアルタイム翻訳するAIツール「OverlaySubs」【生成AIストリーム】",
+          "source": "窓の杜",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yNndxRXF6cnQ0aElZdERqaUJtMHNkMk5La0p6WklXS3gzcFVRV1Vzb0xubVNOV19SZXp2NVVIMXdqc1hhWlZPdGtIZmNzdElPa0stdWlQRFZiZjM2NWE0dFhuQ09xSTBSbFF1bG1kaWtVR2dqc1BZ?oc=5"
+        },
+        {
+          "genre": "小説",
+          "title": "東野圭吾『悪意』",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "猫",
+          "title": "猫の足の裏の毛が果たす役割と安全対策",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "宮城のおいしい店",
+          "title": "【宮城・仙台】ジュワ~ッと口の中に広がる鶏の旨味!気鋭の店主が手掛ける渾身の塩ラーメン",
+          "source": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZUTU2bXlsOU43cHhpMExOZExPclNZLXNKVm9NSjI3bGFYUU5ocWdNcGJ4VVM2cjcxSWtmXzc3Wk9RcWhvNTNiU3VLaHl6aXAyTW5FOEp3M3E4a05MTmtqVlRDN2k0V3ZUdlA5SlU2ZlpabVVQMnNsWkxvWQ?oc=5"
+        },
+        {
+          "genre": "宮城のおいしい店",
+          "title": "「ラーメンWalker宮城グランプリ」新店部門発表!1位は”打ち立て麺”で味わうつけ麺が自慢の店",
+          "source": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94STFFV2s0UW1sR2syektIRURKbHNzUUh1cmM0OUxYRXJIMG5USnVmRUZzVWEtYnZfaGlXMkROWkV0SmpVOTN5RTBROHY2RG10M2lRLVkwempWVFVHUHNaT2JjNnVUcWNxQlFMSjZCUTU4Q1lQVnBuR1hxMUQ?oc=5"
+        },
+        {
+          "genre": "音楽",
+          "title": "ロックバンド「androp」の魅力と東北公演のエピソード",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        }
+      ]
+    },
+    {
+      "id": "20261225-0904",
+      "title": "12月25日（金）の通勤ラジオ",
+      "date": "2026-12-25T09:04:00+09:00",
+      "file": "episodes/20261225-0904.mp3",
+      "script": "episodes/20261225-0904.txt",
+      "bytes": 4413888,
+      "duration": 551.7,
+      "mode": "ai",
+      "chars": 3348,
+      "engine": "gemini",
+      "rate_factor": 1.0,
+      "speech_minutes": 9.06,
+      "tool_version": "13",
+      "weather": "",
+      "topics": [
+        {
+          "genre": "ベガルタ仙台",
+          "title": "岡野一恭平、ベガルタ仙台に2028年2月加入内定 中央大学3年MF、川崎フロンターレ育ちの経歴",
+          "source": "https://mediadogs.jp/",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NVk5zY242SjFaNnpXdWc3ZHFoZFV2N2gxaHhVbzNNX2JlRWVDNy0xb3VWNV9ZOE9aTlRNNjJNQmd6VDVURHFxNlBUR3pWUkZna1c0ZmZzc2xYaUtXMi0zMzg3QmNUZ09LbnprSnRxWFFCUQ?oc=5"
+        },
+        {
+          "genre": "ベガルタ仙台",
+          "title": "ベガルタ仙台ソシオマガジン運用再開およびログイン方法変更のお知らせ",
+          "source": "ベガルタ仙台オフィシャルサイト",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HaXptQTJJUFpQS2duWVhEeFF6Q1NucHlONEJQMUw3bm1hcTgwNm5FZHUtRUVYUlM0dl9uX2lCT1ZLSHNtbWlDUUg1Z1ZZa2MxRzhRcVB1akJ6Z000UDJzYWh4QjBSc1E3?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "【2026年12月25日】最新生成AIニュース5選:Grok 4.8の1.8T循環モデル、OpenAI「EIM-1」の結婚式レポート、DeepSeek V4.1 Flashの43分の1コスト革命|リサ",
+          "source": "Howl.link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBfaktRanBNdlp5X2VMSTNJRFJaRWNDdkx3ajhTTTdqQ0lrNkNpTWFtdUtma2lTTmk0UkVV?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発/運用工程は? 点検のポイントは?:約6割が時短も実感",
+          "source": "ITmedia",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0ta1M2ZkJpNklPTHZHbnRaNTZIdnhIektYSnYyMmlySmM5VjNFSXhZN1YxSjhyM01tdTd2cXdSamtGZU0yVFo0UnQtTHJaUzdhMENwNFdoVE1BM1pValB3TVFtQ1FpLS01WVBlYTYyUlU0dw?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "【EC企業のリアルAI活用最前線】八代目儀兵衛 近藤希史COO「生成AIコールエージェントの実証本格化」",
+          "source": "日本ネット経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oeUdYNUJXVkFkdVlaMFB0azdPZTJIaDRJVFdycEdaeU8ybm9NUk1LZUlRLWRIcXJwMFNGMUR2ejNTc2hZQTBaTExCMm02bWpteWhVcC1R?oc=5"
+        },
+        {
+          "genre": "小説",
+          "title": "宮部みゆき『火車』",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "猫",
+          "title": "猫の「睡眠時間」と夢を見る仕組みについて",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "宮城のおいしい店",
+          "title": "「ラーメンWalker宮城グランプリ」総合部門発表!1位は“懐かし系”中華そばが自慢のあの店",
+          "source": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55QUFMOWRaV1VUekdFTWFDZnJPMWswZ3psaFROV3lSNmlMX0w1cWhaSHRvcHhoUWN0X0cwdE5EUDhDY0VGd1poNHhhNmFtNkVYRFA2WGtPTTJ2S1ptd2tOOENNcXFsNjlkbm1CQ1RFVEVPZUl3VFdpWTEtQ1ZYekE?oc=5"
+        },
+        {
+          "genre": "宮城のおいしい店",
+          "title": "鶏の濃厚な旨味にハマる!ラーメンWalker宮城が注目する鶏そばの新店3選",
+          "source": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FRTZPcFYzMk5BczZuZ29GTDBYN2hmZGlURWJfZGNTTXhpYlh5ZGpIVndjdjZmdWV3VjROTk5WXzBjRGRFblJKWF8tZE13UkZ6d2FkLXZPdFhhX3FvdElNb0RJSHlBVFBqakxzalJR?oc=5"
+        },
+        {
+          "genre": "音楽",
+          "title": "ロックバンド「back number」の魅力とエピソード",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        }
+      ]
+    },
+    {
+      "id": "20261224-0910",
+      "title": "12月24日（木）の通勤ラジオ",
+      "date": "2026-12-24T09:10:40+09:00",
+      "file": "episodes/20261224-0910.mp3",
+      "script": "episodes/20261224-0910.txt",
+      "bytes": 10689984,
+      "duration": 1336.2,
+      "mode": "ai",
+      "chars": 8265,
+      "engine": "gemini",
+      "rate_factor": 1.0,
+      "speech_minutes": 22.14,
+      "tool_version": "13",
+      "weather": "",
+      "topics": [
+        {
+          "genre": "ベガルタ仙台",
+          "title": "ベガルタ仙台、中央大のMF岡野一の加入内定を発表",
+          "source": "河北新報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MOHhEeWNzbE5qM3I1UEhwZkFIOXhOODhPTy1FRzdFX2lGemFwWUt1bVZfN21oTWZxSjlJaFpQM2Q2U083NXRfV2tIZEk5ZXI1WjVURE1sQnl0T1E?oc=5"
+        },
+        {
+          "genre": "ベガルタ仙台",
+          "title": "中田有祐&南創太選手が選んだ! ヤングチーム的「2026ベガルタ仙台流行語大賞」<村林いづみ マイクと紡ぐ物語",
+          "source": "河北新報オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwV1Nyd1NyT1J4Y2F2WWlsOWRlZkJlTVNPcUl5X1M3RHZFVjl3SmlTM2dVS3lDOUZWY01qT21FSEZsa0VzWDdVaHRDM3dXWlU5a054WDktYlFuSmM?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "中小の生成AI活用、65%が業務改善 売上増は25%",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXd3Qnh4UFN3UTRHekM1a09yN2taM0ZNSUo3M3phdVpuRjZhRTNxMm43Um90RHZXc1dvT3BPdXZER09SZExacjZUTjZFdS1OSEF0OFRjNlJ5c0VKRHhFcW9PY0MycWtqR2NtandpbFU2RGxvemM0dE5KVjlsZHlTZHdR0gGWAUFVX3lxTE02WU1KOFctSE9QNFZpaU9xcDZvSU5hWDFNb2QzX0NfWnFubFg3bS01dC15Zm9ObkRuNVpWTElwUWtoV1YwcG4zbElEZjBtMklaUEVaSkJpQ241YUw0d2lMcnBXUjc0TWI1VU43bEx0UVVXVFhTaEwtanFzd2JQZXd3MVJMRVgzRFZNdTZ5Qkk2b3hxdklIZw?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "Zene、「Zene360」でお届け済みのレポートを生成 AI が説明する「AI レポート解説」の提供を開始",
+          "source": "PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LRnJYb3daU1VjdDhkWk5leWlmb1MxTU1TdDA5d1BZMjgtNWowaTVlci1oWGh0ajRFbFJTNXdHOVpTU0loZllBRlhvdjVXVXQzOEEzR1V2aTZGSDVwdDlUNDFFVF9oTVZvM2o4?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "GPTもClaudeも使い分け...JR東日本の「生成AI活用」が凄い、社員自作アプリ800件の全貌",
+          "source": "ビジネス+IT",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JdzJsbVhob1pUaUJreUZXeHlvMGR1TkdyZkcySnFER0NUamJwWnNKWVoxOG5JQUxzTnhWZHFTaVJvUlJ0eWpaNWdPNmk4a2pBU0N3?oc=5"
+        },
+        {
+          "genre": "AI",
+          "title": "生成AIを使って災害現場対応 神奈川県横須賀市が実証実験で手応え",
+          "source": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKS3pvTFhSRFZ3aEhweGJTdGdHclVqeGNncm1ZNzJrdFlZR3IwY2ZqVkpJeTBXLUlOazVFbTlLbHlVaXdHU0FwVXlVTUxuTlpvZGo3Z205WVRMUnlKS2hMdVgwQW1oM1U?oc=5"
+        },
+        {
+          "genre": "小説",
+          "title": "宮部みゆき『火車』",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "猫",
+          "title": "猫の優れた動体視力と狩りの本能の秘密",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        },
+        {
+          "genre": "音楽",
+          "title": "ロックバンド「凛として時雨」の魅力と高い音楽性",
+          "source": "紹介コーナー",
+          "link": "",
+          "kind": "corner"
+        }
+      ]
+    }
+  ]
+}
